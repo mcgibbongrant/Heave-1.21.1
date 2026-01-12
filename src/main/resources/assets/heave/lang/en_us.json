@@ -1,0 +1,13 @@
+{
+  "itemGroup.heave": "Example Mod Tab",
+  "block.heave.example_block": "Example Block",
+  "item.heave.example_item": "Example Item",
+
+  "heave.configuration.title": "Heave Configs",
+  "heave.configuration.section.heave.common.toml": "Heave Configs",
+  "heave.configuration.section.heave.common.toml.title": "Heave Configs",
+  "heave.configuration.items": "Item List",
+  "heave.configuration.logDirtBlock": "Log Dirt Block",
+  "heave.configuration.magicNumberIntroduction": "Magic Number Text",
+  "heave.configuration.magicNumber": "Magic Number"
+}
